@@ -4,12 +4,27 @@
 
 ---
 
+## About Me
+
+Hello! I'm Mohan, a B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning.
+
+This repository documents my programming journey, academic assignments, Linux practice, automation scripts, API experiments, and development projects.
+
+## Repository Sections
+
+| Section | Description |
+|---|---|
+| Linux | Linux commands, system information and binary number representation |
+| ShellScripts | Bash scripts for system information and folder backup automation |
+| API | REST API interaction, responses and data analysis |
+| Portfolio | Web development projects and personal portfolio |
+
 ## Repository Index
 
 | Repository | Description | Tech Stack | Status |
 |---|---|---|---|
-| [CSE103 Lab](https://github.com/irlmohan/cse103-lab-LAB3) | CSE103 lab work — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [Developer Portfolio](https://github.com/irlmohan/developer-portfolio) | Central index of my projects and learning journey | Markdown | Active |
+| [CSE103 Lab](https://github.com/irlmohan/cse103-lab-LAB3) | CSE103 lab work | Git, Python, Bash | Active |
+| [Developer Portfolio](https://github.com/irlmohan/developer-portfolio) | Central index of projects and learning journey | Markdown | Active |
 | [Quiz Master](https://github.com/irlmohan) | Interactive programming quiz website | HTML, CSS, JavaScript | In Progress |
 | [Personal Portfolio](https://github.com/irlmohan) | Personal website showcasing projects and skills | HTML, CSS, JavaScript | In Progress |
 
@@ -23,6 +38,7 @@
 - JavaScript — Beginner
 - Git & GitHub — Beginner
 - Linux Terminal — Beginner
+- Bash Scripting — Beginner
 
 ---
 
@@ -47,5 +63,9 @@
 ## Contact
 
 - GitHub: [irlmohan](https://github.com/irlmohan)
-- LinkedIn: [irlmohan](https://www.linkedin.com/in/irlmohan)
+- LinkedIn: [irlmohan](https://www.linkedin.com/in/irlmohan/)
 - Email: mohxn01@gmail.com
+
+---
+
+Created by Mohan Pathak
