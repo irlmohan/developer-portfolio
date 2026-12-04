@@ -1,0 +1,23 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Mohan
+Roll Number: 2601730153
+Date: Fri Dec  4 13:20:59 UTC 2026
+------------------------------------------
+CPU INFORMATION
+CPU Model: -
+CPU Cores: 2
+------------------------------------------
+MEMORY INFORMATION
+Total Memory: 5.8Gi
+Used Memory: 4.0Gi
+------------------------------------------
+TOP 3 PROCESSES BY CPU USAGE
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+ubuntu      3638 14.6  7.1 4084960 432120 ?      Rsl  13:14   0:53 /usr/bin/gnome-shell --mode=ubuntu
+ubuntu      6662 13.0 11.0 12219748 670072 ?     Sl   13:16   0:36 /snap/firefox/8762/usr/lib/firefox/firefox
+ubuntu      7341  6.3  9.4 7450216 573252 ?      Sl   13:16   0:16 /snap/firefox/8762/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:45607 -prefMapHandle 1:289467 -jsInitHandle 2:161776 -parentBuildID 20260814094907 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {1d896959-2527-4650-818f-8dcffbd84089} -parentPid 6662 -crashHelperPid 6811 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8762/usr/lib/firefox/omni.ja -appomni /snap/firefox/8762/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8762/usr/lib/firefox/browser 9 tab
+------------------------------------------
+Report generated successfully.
+==========================================
